@@ -18,7 +18,3 @@ to the line position error, slowing down as the error grows. The firmware also
 includes logic for gaps, T and Y junctions, loops, inverted (white line)
 sections, lost-line recovery and end-tile detection.
 
-## How to Run
-1. Upload `LFR_3_Race/LFR_3_Race.ino` using the Arduino IDE (board: Arduino Nano).
-2. Place the robot centred on the line and press the left button to calibrate.
-3. Press the right button for the safe profile, or hold it for over 1 s for race.
