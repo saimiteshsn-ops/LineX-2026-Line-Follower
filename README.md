@@ -1,4 +1,3 @@
-# LineX-2026-Line-Follower
 # LineX 2026 – Autonomous Line-Following Robot
 
 ## Hardware
